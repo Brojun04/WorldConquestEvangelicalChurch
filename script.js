@@ -1,0 +1,1 @@
+console.log("Temple Of God Loaded");
